@@ -25,6 +25,20 @@
   <img src="https://skillicons.dev/icons?i=github" alt="GitHub" title="GitHub" width="48" height="48">
   <img src="https://skillicons.dev/icons?i=figma" alt="Figma" title="Figma" width="48" height="48">
   <img src="https://skillicons.dev/icons?i=xd" alt="Adobe XD" title="Adobe XD" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=html" alt="HTML5" title="HTML5" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=css" alt="CSS3" title="CSS3" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=sass" alt="Sass" title="Sass" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" title="MongoDB" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=aws" alt="AWS" title="AWS" width="48" height="48">
+  <img src="./icons/amplify.svg" alt="AWS Amplify" title="AWS Amplify" width="48" height="48">
+  <img src="./icons/android.svg" alt="Android" title="Android" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=flutter" alt="Flutter" title="Flutter" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=dart" alt="Dart" title="Dart" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=postman" alt="Postman" title="Postman" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=linux" alt="Linux" title="Linux" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=unity" alt="Unity" title="Unity" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=ps" alt="Photoshop" title="Photoshop" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=ai" alt="Illustrator" title="Illustrator" width="48" height="48">
 </p>
 
 ## Featured projects
