@@ -1,6 +1,6 @@
 # Hi, I'm Hasan Ali 👋
 
-**Frontend & mobile app developer** working with React.js, Next.js, and React Native. I build web and mobile apps, and take on freelance projects from design to deployment.
+**An Expert Full Stack Web/App Developer from PAKISTAN**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://hasan-ali-portfolio-wine.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/hasan-ali-a34971276/)
