@@ -1,6 +1,6 @@
 # Hi, I'm Hasan Ali 👋
 
-**Frontend & mobile app developer** working with React.js, Next.js, and React Native. I build web and mobile apps at Digitrends, and take on freelance projects from design to deployment.
+**Frontend & mobile app developer** working with React.js, Next.js, and React Native. I build web and mobile apps, and take on freelance projects from design to deployment.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://hasan-ali-portfolio-wine.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/hasan-ali-a34971276/)
@@ -10,35 +10,34 @@
 
 **Web**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![MUI](https://img.shields.io/badge/MUI-007FFF?style=flat-square&logo=mui&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+<img src="https://skillicons.dev/icons?i=react" alt="React" title="React" width="48" height="48">
+<img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js" title="Next.js" width="48" height="48">
+<img src="https://skillicons.dev/icons?i=js" alt="JavaScript" title="JavaScript" width="48" height="48">
+<img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" title="TypeScript" width="48" height="48">
+<img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" title="Tailwind CSS" width="48" height="48">
+<img src="https://skillicons.dev/icons?i=materialui" alt="MUI" title="MUI" width="48" height="48">
+<img src="https://skillicons.dev/icons?i=bootstrap" alt="Bootstrap" title="Bootstrap" width="48" height="48">
+<img src="https://skillicons.dev/icons?i=vite" alt="Vite" title="Vite" width="48" height="48">
 
 **Mobile**
 
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![React Navigation](https://img.shields.io/badge/React_Navigation-6B52AE?style=flat-square)
-![Reanimated](https://img.shields.io/badge/Reanimated-001A72?style=flat-square)
+<img src="https://skillicons.dev/icons?i=react" alt="React Native" title="React Native" width="48" height="48">
+
+React Native, React Navigation, Reanimated
 
 **State, data & forms**
 
-![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white)
-![React Query](https://img.shields.io/badge/React_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
-![Formik](https://img.shields.io/badge/Formik_+_Yup-172B4D?style=flat-square)
-![React Hook Form](https://img.shields.io/badge/React_Hook_Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white)
+<img src="https://skillicons.dev/icons?i=redux" alt="Redux Toolkit" title="Redux Toolkit" width="48" height="48">
+
+Redux Toolkit, React Query, Formik + Yup, React Hook Form
 
 **Backend & tools**
 
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+<img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" title="Node.js" width="48" height="48">
+<img src="https://skillicons.dev/icons?i=express" alt="Express" title="Express" width="48" height="48">
+<img src="https://skillicons.dev/icons?i=firebase" alt="Firebase" title="Firebase" width="48" height="48">
+<img src="https://skillicons.dev/icons?i=git" alt="Git" title="Git" width="48" height="48">
+<img src="https://skillicons.dev/icons?i=figma" alt="Figma" title="Figma" width="48" height="48">
 
 ## Featured projects
 
