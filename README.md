@@ -57,7 +57,6 @@ Most of my day-to-day code lives in private repositories. As part of a team, I h
 
 - **Investment platforms (web and mobile):** individual and corporate onboarding, OTP verification, fund subscriptions and redemptions, transfers, orders, and reports, in React and React Native
 - **Admin panels:** content, conference, and user management in React and Next.js
-- **[Global Entertainment Movement](https://iamgem.org/):** a talent and projects platform in React, React Query, and Tailwind CSS
 
 ## Get in touch
 
