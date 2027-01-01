@@ -8,10 +8,8 @@
 
 ## Tech stack
 
-**Web**
-
 <p>
-  <img src="https://skillicons.dev/icons?i=react" alt="React" title="React" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=react" alt="React and React Native" title="React and React Native" width="48" height="48">
   <img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js" title="Next.js" width="48" height="48">
   <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" title="JavaScript" width="48" height="48">
   <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" title="TypeScript" width="48" height="48">
@@ -19,27 +17,7 @@
   <img src="https://skillicons.dev/icons?i=materialui" alt="MUI" title="MUI" width="48" height="48">
   <img src="https://skillicons.dev/icons?i=bootstrap" alt="Bootstrap" title="Bootstrap" width="48" height="48">
   <img src="https://skillicons.dev/icons?i=vite" alt="Vite" title="Vite" width="48" height="48">
-</p>
-
-**Mobile**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react" alt="React Native" title="React Native" width="48" height="48">
-</p>
-
-React Native, React Navigation, Reanimated
-
-**State, data & forms**
-
-<p>
   <img src="https://skillicons.dev/icons?i=redux" alt="Redux Toolkit" title="Redux Toolkit" width="48" height="48">
-</p>
-
-Redux Toolkit, React Query, Formik + Yup, React Hook Form
-
-**Backend & tools**
-
-<p>
   <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" title="Node.js" width="48" height="48">
   <img src="https://skillicons.dev/icons?i=express" alt="Express" title="Express" width="48" height="48">
   <img src="https://skillicons.dev/icons?i=firebase" alt="Firebase" title="Firebase" width="48" height="48">
